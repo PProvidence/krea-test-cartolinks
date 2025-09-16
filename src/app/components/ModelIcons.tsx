@@ -105,7 +105,7 @@ export const TrainIcon = () => (
       </linearGradient>
     </defs>
 
-    <image href={train.src} x="5" y="5" width="14" height="14" clip-path="url(#circleMask)" />
+    <image href={train.src} x="5" y="5" width="14" height="14" clipPath="url(#circleMask)" />
     <circle cx="12" cy="12" r="6" fill="url(#fadeGradient)"></circle>
     <path d="M16.625 20.1226C14.6815 21.2446 12.3964 21.6219 10.1954 21.1841C7.99441 20.7463 6.02762 19.5232 4.66148 17.7429C3.29534 15.9625 2.62303 13.7462 2.7698 11.5068C2.91658 9.26752 3.87243 7.15792 5.45926 5.57108" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"></path>
     <path d="M20.0107 7.48682C21.0289 9.25025 21.4366 11.3004 21.1709 13.3192C20.9051 15.338 19.9806 17.2127 18.5407 18.6526" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"></path>

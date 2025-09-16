@@ -53,9 +53,6 @@ export const ImageIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
     </svg>
 );
 
-// Add all other icon components here...
-// (VideoIcon, EnhancerIcon, RealtimeIcon, EditIcon, AssetsIcon)
-
 export const VideoIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
     <svg
         width="18"

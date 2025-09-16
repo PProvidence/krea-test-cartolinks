@@ -1,8 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Krea AI Model Gallery
+
+This project is an AI model gallery built with [Next.js](https://nextjs.org), bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Features
+
+- Browse a curated gallery of AI models
+- Generate images and videos using selected models
+- Responsive, modern UI with [Tailwind CSS](https://tailwindcss.com)
+- Optimized font loading with [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) (Geist)
+- SVG and image assets for enhanced visuals
 
 ## Getting Started
 
-First, run the development server:
+To run the development server:
 
 ```bash
 npm run dev
